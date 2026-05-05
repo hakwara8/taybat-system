@@ -107,7 +107,6 @@ export default function Home() {
         <div className="container-custom text-center">
           <p className="mb-2 text-sm">© 2025 نظام الطيبات - الدكتور ضياء العوضي رحمه الله</p>
           <p className="text-xs opacity-80">
-            ⚠️ هذا الموقع لأغراض توعوية وتعليمية. استشر طبيبك قبل اتباع أي نظام غذائي
           </p>
           
           <div className="flex flex-wrap gap-3 justify-center mt-3">
